@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Últimas Notícias | Clube de Regatas do Flamengo</title>
+    <meta name="description" content="As últimas notícias, análises de jogos, mercado da bola e muito mais sobre o Clube de Regatas do Flamengo.">
+    <meta name="keywords" content="Flamengo, notícias, futebol, mercado da bola, resultados, Mengão">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content container">
+            <a href="index.html" class="logo">
+                <img src="img/escudo-flamengo-1.png" alt="Logo do Clube de Regatas do Flamengo">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link active">Últimas Notícias</a></li>
+                    <li><a href="loja.html" class="nav-link">Loja</a></li>
+                    <li><a href="elenco.html" class="nav-link">Elenco</a></li>
+                    <li><a href="galeria.html" class="nav-link">Galerias</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="index.html">Últimas Notícias</a></li>
+                <li><a href="loja.html">Loja</a></li>
+                <li><a href="elenco.html">Elenco</a></li>
+                <li><a href="galeria.html">Galerias</a></li>
+            </ul>
+        </nav>
+        <div class="overlay"></div>
+    </header>
+
+    <main class="site-main">
+        <section class="destaques">
+            <div class="container">
+                <h2 class="section-title">Últimas do Mengão</h2>
+                <div class="carousel-container">
+                    <div id="main-carousel-wrapper" class="carousel-wrapper">
+                        <div class="carousel-slide" style="background-image: url('img/85c78c606024fab62a67a302268ee06d.jpg');">
+                            <div class="carousel-content">
+                                <h3>O maior clássico do Rio de Janeiro: Flamengo vence Vasco por 6 a 1!</h3>
+                                <p>Uma atuação histórica do Mengão que ficará para sempre na memória da torcida.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" style="background-image: url('img/Captura de tela 2025-08-06 172134.png');">
+                            <div class="carousel-content">
+                                <h3>Flamengo vence o Grêmio com gol de Pedro</h3>
+                                <p>Em um jogo emocionante, o Mengão supera o Grêmio por 2 a 1 e assume a liderança do campeonato.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" style="background-image: url('img/Captura de tela 2025-08-06 172045.png');">
+                            <div class="carousel-content">
+                                <h3>Novos reforços chegam ao Ninho do Urubu</h3>
+                                <p>Saúl Ñíguez, Emerson Royal e outros são apresentados e reforçam o elenco.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="main-prev-btn" class="carousel-btn prev-btn">‹</button>
+                    <button id="main-next-btn" class="carousel-btn next-btn">›</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="container conteudo-principal">
+            <div class="col-noticias">
+                <section class="ultimas-noticias">
+                    <h2 class="section-title">Notícias Recentes</h2>
+                    <div class="news-carousel-container">
+                        <button id="news-prev-btn" class="carousel-btn prev-btn">‹</button>
+                        <div id="news-carousel-wrapper" class="news-carousel-wrapper">
+                            <article class="card-noticia">
+                                <img src="img/Captura de tela 2025-08-06 172134.png" alt="Flamengo vence o Grêmio" class="card-noticia__imagem">
+                                <div class="card-noticia__conteudo">
+                                    <h3 class="card-noticia__titulo">Flamengo vence o Grêmio com gol de Pedro</h3>
+                                    <p class="card-noticia__resumo">Em um jogo emocionante, o Mengão supera o Grêmio por 2 a 1 e assume a liderança do campeonato.</p>
+                                    <a href="pedro.html" class="card-noticia__ler-mais">Ler mais</a>
+                                </div>
+                            </article>
+                            <article class="card-noticia">
+                                <img src="img/Captura de tela 2025-08-06 172045.png" alt="De La Cruz é apresentado" class="card-noticia__imagem">
+                                <div class="card-noticia__conteudo">
+                                    <h3 class="card-noticia__titulo">Saúl Ñíguez, Emerson Royal e outros são apresentados no Ninho do Urubu</h3>
+                                    <p class="card-noticia__resumo">Os novos reforços do flamengo são Saúl Ñíguez, Emerson Royal, Samuel Lino, Jorge Carrascal.</p>
+                                    <a href="reforços.html" class="card-noticia__ler-mais">Ler mais</a>
+                                </div>
+                            </article>
+                            <article class="card-noticia">
+                                <img src="img/Captura de tela 2025-08-06 172247.png" alt="Análise tática do Flamengo" class="card-noticia__imagem">
+                                <div class="card-noticia__conteudo">
+                                    <h3 class="card-noticia__titulo">Análise tática: o novo esquema de Filipe Luís</h3>
+                                    <p class="card-noticia__resumo">Entenda como a nova formação tática de Filipe Luís tem melhorado o desempenho defensivo do time.</p>
+                                    <a href="Analise.html" class="card-noticia__ler-mais">Ler mais</a>
+                                </div>
+                            </article>
+                            <article class="card-noticia">
+                                <img src="img/Captura de tela 2025-08-07 164340.png" alt="Mais uma notícia" class="card-noticia__imagem">
+                                <div class="card-noticia__conteudo">
+                                    <h3 class="card-noticia__titulo">O Flamengo oficializou a contratação de Jorginho, volante ítalo-brasileiro de 33 anos.</h3>
+                                    <p class="card-noticia__resumo">Conhecido por sua experiência na Europa, onde venceu a Eurocopa e foi eleito o Melhor Jogador da UEFA em 2021, Jorginho chega para reforçar o meio-campo e já teve sua estreia oficial no Mundial. A torcida aguarda que ele repita o sucesso europeu e ajude o time a conquistar títulos..</p>
+                                    <a href="Jorginho.html" class="card-noticia__ler-mais">Ler mais</a>
+                                </div>
+                            </article>
+                        </div>
+                        <button id="news-next-btn" class="carousel-btn next-btn">›</button>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="col-sidebar">
+                <div class="widget widget-proximo-jogo">
+                    <h3 class="widget-title">Próximo Jogo</h3>
+                    <img src="img/Captura de tela 2025-08-07 165319.png" alt="Copa do Brasil" class="copa">
+                    <p><strong>Flamengo</strong> vs. <strong>Mirassol</strong></p>
+                    <p>Data: 09/08/2025</p>
+                    <p>Local: Maracanã</p>
+                    <p>Horario: 18:30</p>
+                </div>
+                <div class="widget widget-tabela">
+                    <h3 class="widget-title">Tabela do Brasileirão</h3>
+                    <img src="img/Captura de tela 2025-08-06 170229.png" alt="Tabela do Brasileirão" class="tabela">
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content container">
+            <div class="footer-social">
+                <h3 class="Siga">Siga o Mengão</h3>
+                <a href="https://www.facebook.com/FlamengoOficial/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/flamengo/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/Flamengo" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="ano-atual"></span> Flamengo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
